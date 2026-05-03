@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="mmorenoS3.Views.Home"
+             Title="Home">
+	<ContentPage.Resources>
+		<Style TargetType="Label">
+			<Setter Property="TextColor" Value="Beige"/>
+			<Setter Property="BackgroundColor" Value="Aqua"/>
+			<Setter Property="HorizontalOptions" Value="Start"/>
+			<Setter Property="FontSize" Value="18"/>
+		</Style>
+	</ContentPage.Resources>
+	<VerticalStackLayout
+    Spacing="15"
+    Padding="25">
+		<Label x:Name="lblUsuario"
+
+        FontSize="14"
+        TextColor="Red"
+        VerticalOptions="Center"
+        HorizontalOptions="End" />
+
+		<Label Text="VENTANA PRINCIPAL DEL SISTEMA"
+		   FontSize="20"
+		   HorizontalOptions="Center"/>
+		<Button x:Name="btnSaludo"
+				Text="Saludo"
+				Clicked="btnSaludo_Clicked"/>
+
+	</VerticalStackLayout>
+</ContentPage>
